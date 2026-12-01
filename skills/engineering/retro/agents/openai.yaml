@@ -1,5 +1,5 @@
 interface:
   display_name: "Retro"
-  short_description: "Conduct a retrospective on a coding session."
+  short_description: "对一次编码会话进行复盘。 / Conduct a retrospective on a coding session."
 policy:
   allow_implicit_invocation: false

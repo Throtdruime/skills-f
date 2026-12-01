@@ -1,6 +1,6 @@
 ---
 name: ask-matt
-description: Ask which skill or flow fits your situation. A router over the skills in this repo.
+description: "询问哪个技能或流程适合你的情况。本仓库所有技能的导航入口。 / Ask which skill or flow fits your situation. A router over the skills in this repo."
 disable-model-invocation: true
 ---
 

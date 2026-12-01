@@ -1,6 +1,6 @@
 ---
 name: wayfinder
-description: Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.
+description: "把一大块工作（超出单个代理会话能容纳的量）规划成议题跟踪器上一张共享的决策工单地图，再逐个解决，直到通往目标的路径变得清晰。 / Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: implement
-description: "Implement a piece of work based on a spec or set of tickets."
+description: "根据规格文档（spec）或一组工单（ticket）完成一项工作。 / Implement a piece of work based on a spec or set of tickets."
 disable-model-invocation: true
 ---
 

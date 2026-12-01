@@ -1,6 +1,6 @@
 ---
 name: to-tickets
-description: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).
+description: "把计划、规格文档或当前对话拆分成一组曳光弹式（tracer-bullet）工单，每个工单都注明它的阻塞关系，并发布到已配置的议题跟踪器（在本地是每个工单一个文件，阻塞关系以文本记录；在真正的议题跟踪器上则使用原生的阻塞链接）。 / Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker)."
 disable-model-invocation: true
 ---
 

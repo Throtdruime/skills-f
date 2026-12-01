@@ -1,6 +1,6 @@
 ---
 name: loop-me
-description: Grill me about specs for the workflows I want to build, within this workspace.
+description: "在当前工作区内追问我，把我想构建的工作流梳理成规格。 / Grill me about specs for the workflows I want to build, within this workspace."
 disable-model-invocation: true
 argument-hint: "A workflow to design, or nothing to go find one"
 ---

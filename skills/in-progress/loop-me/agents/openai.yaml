@@ -1,5 +1,5 @@
 interface:
   display_name: "Loop Me"
-  short_description: "Spec the workflows you want to build"
+  short_description: "为想构建的工作流写规格 / Spec the workflows you want to build"
 policy:
   allow_implicit_invocation: false

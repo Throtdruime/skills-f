@@ -1,6 +1,6 @@
 ---
 name: wait-what
-description: "Stop. That last message did not land: re-pitch it."
+description: "停一下。上一条消息没讲明白：换个方式重新讲。 / Stop. That last message did not land: re-pitch it."
 disable-model-invocation: true
 ---
 

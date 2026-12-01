@@ -1,6 +1,6 @@
 ---
 name: wizard
-description: Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.
+description: "生成一个交互式 bash 向导，带人一步步完成只有人才能执行的操作。适用于配置基础设施、设置凭据或 CI 密钥、操作不熟悉的第三方控制台，或执行一次性的迁移或切换时。代理自己能完成的步骤不要调用此技能。 / Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself."
 ---
 
 # Wizard

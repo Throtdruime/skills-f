@@ -1,6 +1,6 @@
 ---
 name: chief-of-staff
-description: Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.
+description: "把工作委派给全新的子代理，并把从中学到的东西记在按日期整理的 wiki 里，方便下一次会话接着做。 / Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread."
 disable-model-invocation: true
 ---
 

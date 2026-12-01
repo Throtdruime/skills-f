@@ -1,6 +1,6 @@
 ---
 name: implement-spec
-description: "Implement the result of /to-spec and /to-tickets in code."
+description: "用代码实现 /to-spec 和 /to-tickets 的产出。 / Implement the result of /to-spec and /to-tickets in code."
 disable-model-invocation: true
 ---
 

@@ -1,5 +1,5 @@
 interface:
   display_name: "Writing Shape"
-  short_description: "Shape raw material into an article"
+  short_description: "把原始素材打磨成文章 / Shape raw material into an article"
 policy:
   allow_implicit_invocation: false

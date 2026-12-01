@@ -1,6 +1,6 @@
 ---
 name: writing-fragments
-description: "Writing, explore: mine raw fragments, no structure yet."
+description: "写作的发散（探索）阶段：挖掘零散的原始片段，暂不考虑结构。 / Writing, explore: mine raw fragments, no structure yet."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: scaffold-exercises
-description: Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.
+description: "创建包含章节、题目、答案和讲解的练习目录结构，并确保能通过 lint 检查。适用于用户想搭建练习脚手架、创建练习占位文件，或新建课程章节时。 / Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section."
 ---
 
 # Scaffold Exercises

@@ -1,6 +1,6 @@
 ---
 name: writing-beats
-description: Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.
+description: "写作的收敛（利用）阶段：把原始素材组织成由一个个节拍（beat）构成的叙事旅程，每个术语在被某个节拍用到之前先讲清楚。 / Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it."
 disable-model-invocation: true
 ---
 

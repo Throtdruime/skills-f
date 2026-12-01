@@ -1,5 +1,5 @@
 interface:
   display_name: "Implement"
-  short_description: "Build work from a spec or tickets"
+  short_description: "根据规格文档或工单完成开发 / Build work from a spec or tickets"
 policy:
   allow_implicit_invocation: false

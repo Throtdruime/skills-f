@@ -1,6 +1,6 @@
 ---
 name: prototype
-description: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
+description: "构建一个用完即弃的原型来回答设计问题。适用于用户想快速验证某个状态模型或逻辑是否合理，或探索 UI 应该长什么样时。 / Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like."
 ---
 
 # Prototype

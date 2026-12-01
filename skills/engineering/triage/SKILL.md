@@ -1,6 +1,6 @@
 ---
 name: triage
-description: Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.
+description: "让 issue 和外部 PR 在由分诊角色组成的状态机中流转：分类、核实、必要时追问，并写出可以直接交给代理执行的任务简报。 / Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
 disable-model-invocation: true
 ---
 

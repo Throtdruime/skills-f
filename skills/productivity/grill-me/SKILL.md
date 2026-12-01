@@ -1,6 +1,6 @@
 ---
 name: grill-me
-description: A relentless interview to sharpen a plan or design.
+description: "通过连番追问来打磨计划或设计。 / A relentless interview to sharpen a plan or design."
 disable-model-invocation: true
 ---
 
