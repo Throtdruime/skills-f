@@ -1,6 +1,6 @@
 ---
 name: perfect-docs
-description: "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code."
+description: "软件库文档站的目标状态：快速开始、Learn、Guides 与 Reference，每条事实只保留唯一出处，按学习图谱顺序讲授概念，每个代码示例都对照源码校验，覆盖全部导出项，建立严格的交叉链接并为所有迁移 URL 配置重定向。适用于编写、重构或审计文档站，决定文档内容应归属何处，或添加保证文档与代码一致的检查时。 / The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code."
 ---
 
 # Perfect Docs

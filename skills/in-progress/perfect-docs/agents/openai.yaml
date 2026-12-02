@@ -1,3 +1,3 @@
 interface:
   display_name: "Perfect Docs"
-  short_description: "The target state for a docs site"
+  short_description: "软件库文档站的目标状态规范 / The target state for a docs site"
