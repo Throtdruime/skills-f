@@ -1,0 +1,5 @@
+interface:
+  display_name: "EA"
+  short_description: "你的行政助理：交办任何事务，记住学到的内容，无需管理上下文 / Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context"
+policy:
+  allow_implicit_invocation: false
